@@ -5,7 +5,7 @@ Exercice Uncode School (cas pratique « Le Four du Canal ») : une pâtisserie i
 Cliente et entretien simulés (Mme Passion, propriétaire, personne fictive).
 
 ## Comment lancer
-À définir (la stack n'est pas encore en place).
+Rien à installer : la page est un site statique dans `src/`, publié sur https://four-du-canal.pages.dev à chaque push sur `main` (Cloudflare Pages). En local, ouvrir `src/index.html` dans un navigateur.
 
 ## Documentation
 Toute la documentation interne est dans [docs/](docs/) : contexte, plan, décisions, journal. Le brief et l'entretien simulé sont dans [docs/brief/](docs/brief/).

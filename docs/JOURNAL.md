@@ -2,6 +2,12 @@
 
 Une entrée par session, la plus récente en haut.
 
+### 2026-12-14 (suite) — Phases 0 et 1
+- **Fait :** plan validé ; phase 0 (six vérifications, deux lecteurs Haiku, points décisifs contrôlés) : stack Cloudflare Pages + Tally + Airtable gratuits, avec notation des jurés par Tally et e-mails simulés par formules ; phase 1 : page vide noindex et robots.txt, projet Cloudflare Pages relié par Pierre.
+- **Vérifié :** https://four-du-canal.pages.dev répond 200, balise noindex présente, robots.txt `Disallow: /`.
+- **Durée :** phase 0 ~30 min (estimé 45), phase 1 ~15 min (estimé 15).
+- **Non fait / à reprendre :** phase 2 (textes).
+
 ### 2026-12-14
 - **Demandé :** créer le projet (exercice Uncode School « Le Four du Canal ») ; livrables : seulement la note de cadrage.
 - **Fait :** structure du projet depuis le modèle ; brief Notion copié ; réponses et entretien simulé enregistrés dans `docs/brief/` ; note de cadrage rédigée avec Pierre (sections 1 à 5 et 7 en mode guidé, 6, 8 et 9 en mode rapide), reportée dans Notion (copie du template sous Formation Uncode School > Le Four du Canal), encadrés d'instructions retirés ; passe humanizer sur toute la note (et correction : objectif « mise en ligne » aligné sur la page séparée).

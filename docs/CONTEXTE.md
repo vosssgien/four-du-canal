@@ -18,7 +18,7 @@ Choisie en phase 0 le 2026-12-14 (voir DECISIONS.md). Recommandation de la note 
 | Action | Commande |
 |---|---|
 | Installer | |
-| Lancer | |
+| Lancer | En ligne : https://four-du-canal.pages.dev (déploiement automatique à chaque push sur `main`, dossier `src/`) |
 | Tester | |
 | Build | |
 

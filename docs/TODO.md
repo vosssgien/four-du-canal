@@ -1,7 +1,7 @@
 # TODO
 
 ## En cours
-- [ ] Phase 1 : relier Cloudflare Pages au dépôt, page vide en ligne
+- [ ] Phase 2 : textes de la page (docs/textes.md), dont la mention RGPD du transfert vers les États-Unis
 
 ## À faire
 - [ ] Maquette de la page et du parcours d'inscription
@@ -15,6 +15,7 @@
 <!-- Tâche — raison du blocage — ce qu'il faut pour débloquer -->
 
 ## Fait
+- [x] 2026-12-14 — Phase 1 : page vide en ligne sur https://four-du-canal.pages.dev
 - [x] 2026-12-14 — Phase 0 : stack choisie (Cloudflare Pages, Tally, Airtable)
 - [x] 2026-12-14 — Plan par phases validé par Pierre
 - [x] 2026-12-14 — Création du projet, brief et entretien simulé enregistrés
