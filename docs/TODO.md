@@ -1,7 +1,7 @@
 # TODO
 
 ## En cours
-- [ ] Faire valider le plan par phases (docs/PLAN.md)
+- [ ] Phase 0 : vérifier les six points et choisir la stack
 
 ## À faire
 - [ ] Choisir les outils no-code (page, registre, notation, e-mails simulés)
@@ -16,5 +16,6 @@
 <!-- Tâche — raison du blocage — ce qu'il faut pour débloquer -->
 
 ## Fait
+- [x] 2026-12-14 — Plan par phases validé par Pierre
 - [x] 2026-12-14 — Création du projet, brief et entretien simulé enregistrés
 - [x] 2026-12-14 — Note de cadrage rédigée (9 sections, Notion, version 0.1)
