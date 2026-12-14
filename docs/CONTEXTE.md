@@ -9,10 +9,10 @@ Niveau 3 du brief, détaillé dans la note de cadrage (section 5).
 - **Exclu :** refonte du site existant, vérification d'identité ou d'âge, liste d'attente automatisée, gestion des contestations dans l'outil, envoi réel d'e-mails, paiement, suivi de fréquentation en boutique.
 
 ## Stack technique
-À décider dans le plan. Recommandation de la note de cadrage : no-code total (budget de quelques centaines d'euros, mise en ligne sous une semaine, pas de technicien).
-- Langage :
-- Frameworks / librairies :
-- Outils (build, tests, déploiement) :
+Choisie en phase 0 le 2026-12-14 (voir DECISIONS.md). Recommandation de la note de cadrage : no-code total (budget de quelques centaines d'euros, mise en ligne sous une semaine, pas de technicien).
+- Page : HTML / CSS statique sur Cloudflare Pages (gratuit), reliée au dépôt GitHub
+- Formulaires : Tally (gratuit) pour l'inscription et la notation des jurés ; registre et classement : Airtable (gratuit, données aux États-Unis, annoncé)
+- E-mails simulés : champs calculés Airtable, sans envoi ni automatisation
 
 ## Commandes utiles
 | Action | Commande |

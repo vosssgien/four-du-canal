@@ -1,13 +1,16 @@
 # Plan de réalisation
 
-État : **validé par Pierre le 2026-12-14.** Phase en cours : 0 (choix des outils)
+État : **validé par Pierre le 2026-12-14.** Phase en cours : 1 (environnement)
 
 ## 1. Principe technique
 Niveau 3 du brief, en no-code (recommandation de la note de cadrage). Proposition de stack, proche de celle de `crossfit-maignon` pour réutiliser ce qui a marché :
 - **Page du concours** : HTML / CSS statique, hébergée gratuitement sur Cloudflare Pages et reliée au dépôt GitHub. Le site WordPress de la cliente n'y renvoie que par un lien.
-- **Inscription** : formulaire Tally (gratuit) intégré à la page, envoyé vers le registre.
-- **Registre, notation, classement** : Airtable (offre gratuite). Une table des inscrits (saisie par Anne possible), une table des notes (3 jurés × 3 critères), une interface par juré, un classement calculé, une vue publique en lecture seule (prénom + initiale, rang, note).
-- **E-mails simulés** : une automatisation Airtable qui écrit chaque e-mail (contenu, déclencheur, destinataire) dans une table « E-mails simulés » au lieu de l'envoyer. Rien n'est envoyé, et c'est affiché clairement.
+- **Inscription** : formulaire Tally (gratuit) intégré à la page, envoyé vers le registre ; fermeture au 60e inscrit et blocage des doublons réglés dans Tally.
+- **Notation** : un formulaire Tally par juré, protégé par mot de passe, envoyé vers la table des notes. Les jurés n'ouvrent jamais Airtable (phase 0 : pas de droits par juré dans Airtable gratuit).
+- **Registre et classement** : Airtable (offre gratuite, 3 éditeurs : Mme Passion, Anne, le responsable du site). Une table des inscrits (saisie par Anne possible), une table des notes (une fiche par candidat et par juré, 3 critères), un classement calculé, une vue publique partagée (prénom + initiale, rang, note), téléchargement CSV désactivé.
+- **E-mails simulés** : des champs calculés (formules) dans la table des inscrits donnent, pour chaque e-mail, le contenu, le déclencheur et le destinataire ; une vue liste les rappels de la veille. Aucune automatisation (quota gratuit de 100 exécutions par mois insuffisant), rien n'est envoyé, et c'est affiché clairement.
+
+**Phase 0 terminée le 2026-12-14** : résultats et sources dans DECISIONS.md.
 
 À vérifier en phase 0, avant de s'engager (sur les sites officiels) :
 1. fermeture du formulaire Tally au 60e inscrit dans l'offre gratuite ;
@@ -23,14 +26,14 @@ Chaque phase se termine par un résultat **vérifiable** (test, rendu, démonstr
 
 | Phase | Contenu | Terminé quand | Durée estimée |
 |---|---|---|---|
-| 0 | **Choix des outils.** Vérifier les six points ci-dessus sur les sites officiels ; Pierre valide la stack. | Stack inscrite dans DECISIONS.md, avec le résultat de chaque vérification et sa source | ~45 min |
+| 0 | **Choix des outils.** Vérifier les six points ci-dessus sur les sites officiels ; Pierre valide la stack. | Stack inscrite dans DECISIONS.md, avec le résultat de chaque vérification et sa source | ~45 min, **réel ~30 min** (2 lecteurs en parallèle + contrôle des points décisifs). **Terminée le 2026-12-14** : stack validée par Pierre, avec 2 changements (notation par Tally, e-mails par formules) |
 | 1 | **Environnement.** Hébergement relié au dépôt, page vide en ligne. | Une URL affiche une page vide, déployée depuis `main` | ~15 min (+ connexion de Pierre à Cloudflare) |
 | 2 | **Textes.** Présentation du concours, conditions, déroulé, jury et critères, infos pratiques, mentions RGPD, avec les inconnues marquées « à confirmer ». | Validation écrite de Pierre (`docs/textes.md`) | ~30 min (+ relecture) |
 | 3 | **Maquette.** Page mobile et ordinateur, parcours d'inscription, écran de confirmation. **Prérequis :** réponse de Mme Passion sur la page séparée reliée par un lien (proposition de la note, section 5), car une page intégrée à WordPress change la maquette. | Validation écrite de Pierre, maquette dans `docs/design/` | ~45 min (+ relecture) |
 | 4 | **Architecture.** Tables et champs, qui voit quoi (section 3 de la note), règles de calcul (moyenne, ex-aequo par l'originalité), critères d'acceptation par vue. | `docs/ARCHITECTURE.md` rempli et validé par Pierre | ~45 min (+ relecture) |
 | 5 | **Niveau 1 : page + inscription.** Création du registre Airtable (table des inscrits, champs définis en phase 4), intégration de la page, formulaire Tally branché sur cette table, contrôles des champs, retour clair après envoi, plafond de 60. **Prérequis bloquant :** les hypothèses hautes de la note (section 8) sont validées par Mme Passion (validation simulée : entretien d'exercice, réponses données par Claude en jeu de rôle). | Critères d'acceptation de la page et du formulaire validés sur mobile et ordinateur ; les inscriptions de test arrivent bien dans la table des inscrits | ~1 h 45 |
-| 6 | **Niveau 2 : gestion, notation, classement.** Sur le registre créé en phase 5 : saisie par Anne des inscriptions caisse et téléphone, repérage des doublons ; table des notes, interfaces jurés, calcul, vue publique du classement. | Un concours test (5 candidats fictifs, 3 jurés) donne un classement juste, vérifié à la main ; le lien public du classement, ouvert en navigation privée, n'affiche que prénom, initiale, rang et note (aucune coordonnée, aucune note par juré) | ~1 h 15 |
-| 7 | **Niveau 3 : e-mails simulés.** Confirmation à l'inscription, rappel la veille, journal des e-mails simulés. | Pour chaque e-mail : contenu, déclencheur et destinataire visibles, mention « simulé » | ~45 min |
+| 6 | **Niveau 2 : gestion, notation, classement.** Sur le registre créé en phase 5 : saisie par Anne des inscriptions caisse et téléphone, repérage des doublons ; table des notes, formulaires Tally des jurés (un par juré, mot de passe), calcul, vue publique du classement. | Un concours test (5 candidats fictifs, 3 jurés) donne un classement juste, vérifié à la main ; le lien public du classement, ouvert en navigation privée, n'affiche que prénom, initiale, rang et note (aucune coordonnée, aucune note par juré) | ~1 h 15 |
+| 7 | **Niveau 3 : e-mails simulés.** Confirmation à l'inscription, rappel la veille, par champs calculés dans Airtable (sans automatisation) et vue des rappels de la veille. | Pour chaque e-mail : contenu, déclencheur et destinataire visibles, mention « simulé » | ~45 min |
 | 8 | **Conformité et vérifications.** RGPD, accessibilité, éco-conception ; 2 ou 3 vérifications du parcours et des cas d'erreur, avec résultats. | Liste de contrôle cochée, résultats notés dans `docs/verifications.md` | ~45 min |
 | 9 | **Rendu.** README (comment lancer, ce qui marche vraiment), démonstration enregistrée, note de cadrage publiée par lien. | Tous les éléments de la section 5 du brief sont prêts | ~45 min (+ enregistrement de Pierre) |
 
