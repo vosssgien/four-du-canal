@@ -6,7 +6,8 @@ Une entrée par session, la plus récente en haut.
 - **Fait :** plan validé ; phase 0 (six vérifications, deux lecteurs Haiku, points décisifs contrôlés) : stack Cloudflare Pages + Tally + Airtable gratuits, avec notation des jurés par Tally et e-mails simulés par formules ; phase 1 : page vide noindex et robots.txt, projet Cloudflare Pages relié par Pierre.
 - **Vérifié :** https://four-du-canal.pages.dev répond 200, balise noindex présente, robots.txt `Disallow: /`.
 - **Durée :** phase 0 ~30 min (estimé 45), phase 1 ~15 min (estimé 15).
-- **Non fait / à reprendre :** phase 2 (textes).
+- **Phase 2 :** textes de la page, des formulaires et des e-mails simulés dans docs/textes.md, validés par Pierre (~30 min). Relecture externe : deux remarques fondées sur l'état d'avant la phase 0 ; hébergement Tally / Airtable recontrôlé sur les pages officielles et noté dans DECISIONS.
+- **Non fait / à reprendre :** phase 3 (maquette) ; 8 questions [À CONFIRMER] à lever.
 
 ### 2026-12-14
 - **Demandé :** créer le projet (exercice Uncode School « Le Four du Canal ») ; livrables : seulement la note de cadrage.

@@ -1,6 +1,6 @@
 # Plan de réalisation
 
-État : **validé par Pierre le 2026-12-14.** Phase en cours : 2 (textes)
+État : **validé par Pierre le 2026-12-14.** Phase en cours : 3 (maquette)
 
 ## 1. Principe technique
 Niveau 3 du brief, en no-code (recommandation de la note de cadrage). Proposition de stack, proche de celle de `crossfit-maignon` pour réutiliser ce qui a marché :
@@ -28,7 +28,7 @@ Chaque phase se termine par un résultat **vérifiable** (test, rendu, démonstr
 |---|---|---|---|
 | 0 | **Choix des outils.** Vérifier les six points ci-dessus sur les sites officiels ; Pierre valide la stack. | Stack inscrite dans DECISIONS.md, avec le résultat de chaque vérification et sa source | ~45 min, **réel ~30 min** (2 lecteurs en parallèle + contrôle des points décisifs). **Terminée le 2026-12-14** : stack validée par Pierre, avec 2 changements (notation par Tally, e-mails par formules) |
 | 1 | **Environnement.** Hébergement relié au dépôt, page vide en ligne. | Une URL affiche une page vide, déployée depuis `main` | ~15 min (+ connexion de Pierre à Cloudflare), **réel ~15 min**. **Terminée le 2026-12-14** : https://four-du-canal.pages.dev |
-| 2 | **Textes.** Présentation du concours, conditions, déroulé, jury et critères, infos pratiques, mentions RGPD, avec les inconnues marquées « à confirmer ». | Validation écrite de Pierre (`docs/textes.md`) | ~30 min (+ relecture) |
+| 2 | **Textes.** Présentation du concours, conditions, déroulé, jury et critères, infos pratiques, mentions RGPD, avec les inconnues marquées « à confirmer ». | Validation écrite de Pierre (`docs/textes.md`) | ~30 min (+ relecture), **réel ~30 min**. **Terminée le 2026-12-14** |
 | 3 | **Maquette.** Page mobile et ordinateur, parcours d'inscription, écran de confirmation. **Prérequis :** réponse de Mme Passion sur la page séparée reliée par un lien (proposition de la note, section 5), car une page intégrée à WordPress change la maquette. | Validation écrite de Pierre, maquette dans `docs/design/` | ~45 min (+ relecture) |
 | 4 | **Architecture.** Tables et champs, qui voit quoi (section 3 de la note), règles de calcul (moyenne, ex-aequo par l'originalité), critères d'acceptation par vue. | `docs/ARCHITECTURE.md` rempli et validé par Pierre | ~45 min (+ relecture) |
 | 5 | **Niveau 1 : page + inscription.** Création du registre Airtable (table des inscrits, champs définis en phase 4), intégration de la page, formulaire Tally branché sur cette table, contrôles des champs, retour clair après envoi, plafond de 60. **Prérequis bloquant :** les hypothèses hautes de la note (section 8) sont validées par Mme Passion (validation simulée : entretien d'exercice, réponses données par Claude en jeu de rôle). | Critères d'acceptation de la page et du formulaire validés sur mobile et ordinateur ; les inscriptions de test arrivent bien dans la table des inscrits | ~1 h 45 |

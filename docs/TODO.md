@@ -1,7 +1,8 @@
 # TODO
 
 ## En cours
-- [ ] Phase 2 : textes de la page (docs/textes.md), dont la mention RGPD du transfert vers les États-Unis
+- [ ] Phase 3 : maquette (prérequis : réponse sur la page séparée)
+- [ ] Lever les 8 questions [À CONFIRMER] de docs/textes.md (validation simulée)
 
 ## À faire
 - [ ] Maquette de la page et du parcours d'inscription
@@ -15,6 +16,7 @@
 <!-- Tâche — raison du blocage — ce qu'il faut pour débloquer -->
 
 ## Fait
+- [x] 2026-12-14 — Phase 2 : textes validés (docs/textes.md)
 - [x] 2026-12-14 — Phase 1 : page vide en ligne sur https://four-du-canal.pages.dev
 - [x] 2026-12-14 — Phase 0 : stack choisie (Cloudflare Pages, Tally, Airtable)
 - [x] 2026-12-14 — Plan par phases validé par Pierre
