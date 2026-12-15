@@ -48,6 +48,7 @@ Chaque phase se termine par un résultat **vérifiable** (test, rendu, démonstr
 | Un prestataire ne convient pas pour des données personnelles (pas de DPA, hébergement hors UE sans encadrement) | Outil à remplacer en cours de route | Vérification en phase 0, avant tout build |
 | Quota d'automatisations Airtable atteint | E-mails simulés qui ne se déclenchent plus | Quota vérifié en phase 0, comparé au besoin |
 | Hypothèses hautes non validées (date, page séparée, saisie par Anne, format de publication, règles de calcul) | Build sur des règles fausses, à reprendre | Phase 5 bloquée tant qu'elles ne sont pas validées |
+| Le lien depuis le site WordPress n'est pas posé le 18/12 : le proche ne vient que le dimanche 20/12 (constaté le 15/12, validation simulée) | Page en ligne mais peu visible pendant deux jours de la période d'inscription | Mme Passion demande au proche de poser le lien dans la semaine ; secours dès le 18/12 : lien Instagram et affiche avec QR code en caisse ; note de cadrage, section 7 |
 
 ## 4. Décisions encore ouvertes
 1. ~~Stack~~ : tranchée en phase 0 (DECISIONS.md).

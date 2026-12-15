@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maquette – Concours de pâtisserie – Le Four du Canal</title>
+<style>
+/* Palette NEUTRE PROPOSÉE, à valider : la charte de la boutique est [À CONFIRMER] (aucune donnée dans le brief ni l'entretien).
+   Contrastes calculés le 15/12 (WCAG AA) : texte 16,2:1, texte secondaire 7,5:1, bouton 14,2:1, message d'erreur 6,5:1, bordure des champs 3,7:1. */
+:root{
+  --fond:#FAF8F5; --surface:#FFFFFF; --texte:#1F1B16; --texte-2:#55504A;
+  --accent:#2E2A26; --accent-texte:#FFFFFF; --trait:#DDD8D1;
+  --note-fond:#FFF4CC; --note-trait:#B38600; --note-texte:#4A3800;
+  --rayon:10px; --max:1040px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--texte)}
+:focus-visible{outline:3px solid var(--texte);outline-offset:3px}
+.conteneur{max-width:var(--max);margin:0 auto;padding:0 20px}
+.bandeau-exercice{background:var(--accent);color:var(--accent-texte);font-size:.875rem;padding:8px 20px;text-align:center}
+.annot{display:block;background:var(--note-fond);border:2px dashed var(--note-trait);color:var(--note-texte);border-radius:6px;padding:6px 10px;font-size:.85rem;margin:8px 0}
+.annot::before{content:"Note de maquette : ";font-weight:700}
+header.site{border-bottom:1px solid var(--trait);background:var(--surface)}
+header.site .conteneur{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;justify-content:center;width:150px;height:48px;border:2px dashed var(--trait);border-radius:6px;font-size:.8rem;color:var(--texte-2);text-align:center}
+.retour{font-size:.9rem}
+.hero{padding-top:48px;padding-bottom:32px}
+.hero h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:0 0 12px}
+.hero p.accroche{font-size:1.15rem;color:var(--texte-2);margin:0 0 20px;max-width:38em}
+.infos{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-wrap:wrap;gap:10px}
+.infos li{background:var(--surface);border:1px solid var(--trait);border-radius:999px;padding:6px 14px;font-weight:600}
+.bouton{display:inline-block;background:var(--accent);color:var(--accent-texte);text-decoration:none;font-weight:700;padding:14px 26px;border-radius:var(--rayon);border:0;font-size:1rem;cursor:pointer}
+.photo{margin-top:28px;aspect-ratio:16/7;border:2px dashed var(--trait);border-radius:var(--rayon);display:flex;align-items:center;justify-content:center;color:var(--texte-2);text-align:center;padding:12px;background:var(--surface)}
+section{padding:32px 0;border-top:1px solid var(--trait)}
+h2{font-size:1.5rem;margin:0 0 14px}
+.grille{display:grid;gap:20px}
+@media (min-width:768px){.grille-2{grid-template-columns:1fr 1fr}.grille-3{grid-template-columns:repeat(3,1fr)}}
+.carte{background:var(--surface);border:1px solid var(--trait);border-radius:var(--rayon);padding:18px}
+.carte h3{margin:0 0 6px;font-size:1.1rem}
+ol.etapes{padding-left:1.3em;margin:0}
+ol.etapes li{margin-bottom:8px}
+/* Formulaire (aperçu du formulaire Tally intégré) */
+.formulaire{background:var(--surface);border:1px solid var(--trait);border-radius:var(--rayon);padding:22px;max-width:620px}
+.champ{margin-bottom:16px}
+.champ label{display:block;font-weight:600;margin-bottom:4px}
+.champ .aide{display:block;font-size:.85rem;color:var(--texte-2);margin-bottom:6px}
+.champ input[type=text],.champ input[type=email],.champ input[type=tel],.champ select{width:100%;padding:11px 12px;border:1.5px solid #8A847C;border-radius:8px;font:inherit;background:#fff}
+.champ.erreur input{border-color:#B3261E}
+.msg-erreur{display:block;color:#B3261E;font-size:.875rem;margin-top:4px;font-weight:600}
+.case{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}
+.case input{margin-top:5px;width:18px;height:18px;flex:none}
+.oblig{color:#B3261E}
+.facult{font-weight:400;color:var(--texte-2);font-size:.85rem}
+.ecran{background:var(--surface);border:2px solid var(--accent);border-radius:var(--rayon);padding:22px;max-width:620px}
+.ecran h3{margin-top:0}
+.rgpd{font-size:.95rem}
+.rgpd dt{font-weight:700;margin-top:10px}
+.rgpd dd{margin:2px 0 0}
+.lots li{margin-bottom:6px}
+.classement table{border-collapse:collapse;width:100%;max-width:520px;background:var(--surface)}
+.classement th,.classement td{border:1px solid var(--trait);padding:8px 10px;text-align:left}
+footer{border-top:1px solid var(--trait);padding:28px 0 40px;font-size:.9rem;color:var(--texte-2)}
+footer a{color:var(--texte-2)}
+.planche-titre{background:#EDEAE5;padding:14px 20px;font-size:.9rem;border-bottom:1px solid var(--trait)}
+.planche-titre strong{display:block;font-size:1rem}
+</style>
+</head>
+<body>
+
+<div class="planche-titre"><div class="conteneur">
+<strong>Maquette phase 3 – Le Four du Canal (version 1, 15/12/2026, à valider par Pierre)</strong>
+Page unique responsive (mobile et ordinateur). Les encadrés jaunes « Note de maquette » n'apparaîtront pas sur le site. Textes repris de <code>docs/textes.md</code>.<br><strong>Sources des faits</strong> : entretien de recueil (14/12) et <strong>entretien de validation simulé du 15/12</strong> (<code>docs/brief/entretien-validation-simule-2026-12-15.md</code> : Pierre a posé les questions, Claude a répondu à la place de Mme Passion en jeu de rôle). Hébergement des données : vérifié en phase 0 sur les pages officielles de Tally et d'Airtable (<code>docs/DECISIONS.md</code>). Adresse, personnes et dates fictives.
+</div></div>
+
+<div class="bandeau-exercice" role="note">Exercice de formation (Uncode School). La pâtisserie Le Four du Canal, le concours, l'adresse et les personnes sont fictifs. Aucune inscription n'est réelle.</div>
+
+<header class="site">
+  <div class="conteneur">
+    <div class="logo" role="img" aria-label="Logo du Four du Canal">Logo de la boutique<br>[À CONFIRMER]</div>
+    <a class="retour" href="#">← Retour au site du Four du Canal</a>
+  </div>
+  <div class="conteneur"><span class="annot">Logo, couleurs et polices de la boutique [À CONFIRMER] : le brief et l'entretien ne donnent aucune charte graphique. Palette neutre proposée ici (crème, brun très foncé, blanc), à valider. Adresse du site WordPress pour le lien « Retour » [À CONFIRMER].</span></div>
+</header>
+
+<main>
+  <div class="conteneur hero">
+    <h1>Le grand concours de pâtisserie amateur du Four du Canal</h1>
+    <p class="accroche">Tu fais des gâteaux qui rendent tout le monde heureux ? Viens le prouver à nos pâtissiers.</p>
+    <ul class="infos" aria-label="Informations clés">
+      <li>Samedi 2 janvier 2027, 9 h – 12 h 30</li>
+      <li>14 quai du Canal</li>
+      <li>Gratuit, 60 places</li>
+    </ul>
+    <a class="bouton" href="#inscription">Je m'inscris</a>
+    <span class="annot">Date, horaires (9 h – 12 h 30) et adresse fictive : réponses de Mme Passion, entretien de validation simulé du 15/12 (Q1).</span>
+    <div class="photo" role="img" aria-label="Photo de la vitrine de la boutique">Photo de la vitrine (envoyée par Mme Passion) [À CONFIRMER]<br>Image compressée, format WebP, moins de 150 Ko</div>
+  </div>
+
+  <section aria-labelledby="t-bref"><div class="conteneur">
+    <h2 id="t-bref">Le concours en bref</h2>
+    <p>Le Four du Canal organise son premier concours amateur. Tu prépares ta meilleure création chez toi, tu l'apportes le matin, notre jury la goûte, et les trois premiers repartent avec un lot. Pas de recette imposée : classique, revisitée ou complètement folle, c'est toi qui choisis.</p>
+    <div class="grille grille-3">
+      <div class="carte"><h3>Une création</h3><p>Une seule par personne, assez grande pour que trois personnes la goûtent.</p></div>
+      <div class="carte"><h3>Ses ingrédients</h3><p>La liste sur un papier, pour les allergies (fruits à coque surtout).</p></div>
+      <div class="carte"><h3>Ton numéro</h3><p>Sur une étiquette, sans ton nom : le jury note à l'aveugle.</p></div>
+    </div>
+    <p>Nous n'avons pas de place au frais pour les créations. Si la tienne craint la chaleur, transporte-la au frais : elle sera goûtée dans la matinée.</p>
+    <span class="annot">Création apportée, une par personne, liste d'ingrédients (allergènes, fruits à coque), pas de place au frais, étiquette sans nom : entretien de validation simulé du 15/12 (Q2 et Q6).</span>
+  </div></section>
+
+  <section aria-labelledby="t-qui"><div class="conteneur grille grille-2">
+    <div>
+      <h2 id="t-qui">Qui peut participer ?</h2>
+      <ul><li>Tu as 18 ans ou plus.</li><li>Tu habites le département.</li><li>Tu n'es pas pâtissier ou pâtissière de métier.</li></ul>
+      <p>Inscription gratuite, 60 places (la taille de notre fournil). Le formulaire se ferme dès que les 60 places sont prises. Tu peux aussi t'inscrire en boutique ou par téléphone : c'est la même liste.</p>
+    </div>
+    <div>
+      <h2>Comment se passe la matinée ?</h2>
+      <ol class="etapes">
+        <li><strong>9 h</strong> : accueil par la porte du fournil (pas par la boutique). Tu poses ta création avec ton numéro.</li>
+        <li>Le jury passe devant chaque création, goûte et note.</li>
+        <li><strong>Vers midi</strong> : annonce du classement et remise des lots, dans la boutique et sur le quai. Tes proches sont les bienvenus, un café est offert.</li>
+      </ol>
+      <p>Le matin, le fournil est réservé aux candidats et au jury. Le public ne goûte pas les créations.</p>
+      <span class="annot">Conditions : « le département » remplace « la région », précision donnée par Mme Passion le 15/12 (Q3), reportée dans la note (section 8). Déroulé, porte du fournil, café, public exclu le matin : entretien du 15/12 (Q1 et Q4).</span>
+    </div>
+  </div></section>
+
+  <section aria-labelledby="t-jury"><div class="conteneur grille grille-2">
+    <div>
+      <h2 id="t-jury">Le jury et les critères</h2>
+      <p>Trois personnes notent chaque création : Mme Passion, la propriétaire, et deux pâtissiers de l'équipe. Elles ne voient que ton numéro.</p>
+      <p>Chaque juré donne trois notes sur 10, qui comptent autant : <strong>le goût</strong>, <strong>l'aspect visuel</strong>, <strong>l'originalité</strong>. Ta note finale est la moyenne des neuf notes. En cas d'égalité, l'originalité départage ; si l'égalité reste, les candidats sont ex aequo et partagent le lot.</p>
+    </div>
+    <div>
+      <h2>Les prix</h2>
+      <ul class="lots">
+        <li><strong>1er</strong> : une matinée au fournil avec notre équipe, un bon d'achat de 50 € et ta création vendue une semaine en boutique, avec ton prénom (si tu es d'accord).</li>
+        <li><strong>2e</strong> : un bon d'achat de 30 €.</li>
+        <li><strong>3e</strong> : un bon d'achat de 20 €.</li>
+      </ul>
+      <p>Et chaque candidat repart avec une viennoiserie.</p>
+      <span class="annot">Lots, montants et viennoiserie : proposés par Mme Passion le 15/12 (Q7). Égalité : originalité, puis ex aequo et lot partagé, validé le 15/12 (règles), reporté dans la note (section 8).</span>
+    </div>
+  </div></section>
+
+  <section aria-labelledby="t-classement" class="classement"><div class="conteneur">
+    <h2 id="t-classement">Le classement</h2>
+    <p>Publié ici et affiché en boutique après la validation de Mme Passion : prénom et initiale du nom, rang et note. Sans ton accord, tu figures sous ton numéro. Une fois publié, il n'est plus modifié, sauf erreur évidente.</p>
+    <span class="annot">Avant le 2 janvier : « Le classement sera publié ici le 2 janvier vers midi. » Après : tableau ci-dessous, alimenté par la vue publique Airtable (données fictives).</span>
+    <table>
+      <caption class="annot" style="caption-side:top;text-align:left">Exemple, données fictives : noms remplacés par des exemples manifestement fictifs</caption>
+      <thead><tr><th scope="col">Rang</th><th scope="col">Candidat</th><th scope="col">Note /10</th></tr></thead>
+      <tbody><tr><td>1</td><td>Candidate Exemple A.</td><td>8,7</td></tr><tr><td>2</td><td>Candidat n° 23</td><td>8,4</td></tr><tr><td>3</td><td>Candidat Exemple B.</td><td>8,1</td></tr></tbody>
+    </table>
+  </div></section>
+
+  <section id="inscription" aria-labelledby="t-inscription"><div class="conteneur">
+    <h2 id="t-inscription">Inscris-toi</h2>
+    <span class="annot">Formulaire Tally intégré dans la page. Aperçu non fonctionnel : l'état « erreur » est montré sur le champ e-mail. Les champs obligatoires portent une étoile expliquée en tête.</span>
+    <form class="formulaire" onsubmit="return false" novalidate>
+      <p class="aide"><span class="oblig">*</span> champ obligatoire</p>
+      <div class="champ"><label for="f-prenom">Prénom <span class="oblig">*</span></label><input id="f-prenom" type="text" autocomplete="given-name"></div>
+      <div class="champ"><label for="f-nom">Nom <span class="oblig">*</span></label><input id="f-nom" type="text" autocomplete="family-name"></div>
+      <div class="champ erreur"><label for="f-email">E-mail <span class="oblig">*</span></label><span class="aide" id="a-email">Pour te confirmer l'inscription et te rappeler le concours la veille.</span><input id="f-email" type="email" autocomplete="email" value="prenom@exemple" aria-invalid="true" aria-describedby="a-email e-email"><span class="msg-erreur" id="e-email">Indique une adresse e-mail valide, par exemple prenom@exemple.fr.</span></div>
+      <div class="champ"><label for="f-tel">Téléphone <span class="oblig">*</span></label><span class="aide" id="a-tel">Seulement pour te joindre en cas d'imprévu le jour du concours.</span><input id="f-tel" type="tel" autocomplete="tel" aria-describedby="a-tel"></div>
+      <div class="champ"><label for="f-cp">Code postal <span class="facult">(facultatif)</span></label><span class="aide" id="a-cp">Nous aide à savoir si le concours touche le quartier.</span><input id="f-cp" type="text" inputmode="numeric" autocomplete="postal-code" aria-describedby="a-cp"></div>
+      <div class="champ"><label for="f-connu">Comment as-tu connu Le Four du Canal ? <span class="oblig">*</span></label>
+        <select id="f-connu"><option>Choisis une réponse</option><option>Je suis déjà client ou cliente</option><option>Par le bouche-à-oreille</option><option>Par Internet ou les réseaux sociaux</option><option>En passant devant la boutique</option><option>Je ne connaissais pas la boutique avant ce concours</option></select></div>
+      <div class="case"><input type="checkbox" id="c-age"><label for="c-age">Je certifie avoir 18 ans ou plus. <span class="oblig">*</span></label></div>
+      <div class="case"><input type="checkbox" id="c-cond"><label for="c-cond">Je certifie habiter le département et ne pas être pâtissier ou pâtissière de métier. <span class="oblig">*</span></label></div>
+      <div class="case"><input type="checkbox" id="c-pub"><label for="c-pub">J'accepte que mon prénom et l'initiale de mon nom apparaissent dans le classement publié sur le site et en boutique. <span class="facult">(facultatif : sinon, tu apparais sous ton numéro)</span></label></div>
+      <div class="case"><input type="checkbox" id="c-photo"><label for="c-photo">J'accepte d'être pris ou prise en photo le jour du concours, et que la boutique publie ces photos (vitrine, réseaux). <span class="facult">(facultatif)</span></label></div>
+      <div class="case"><input type="checkbox" id="c-rgpd"><label for="c-rgpd">J'ai lu <a href="#donnees">comment mes données sont utilisées</a>. <span class="oblig">*</span></label></div>
+      <button class="bouton" type="submit">Valider mon inscription</button>
+    </form>
+
+    <h3 style="margin-top:28px">Après l'envoi : écran de confirmation</h3>
+    <div class="ecran" role="status">
+      <h3>C'est noté, ton inscription est enregistrée !</h3>
+      <p>Ton numéro de candidat : <strong>[À DÉCIDER en phase 4]</strong></p>
+      <span class="annot">Où et comment le candidat obtient son numéro sans e-mail réel : choix de conception de la phase 4.</span>
+      <p>Tu vas recevoir un e-mail de confirmation (simulé dans cet exercice : aucun e-mail n'est réellement envoyé).</p>
+      <p>Rendez-vous le samedi 2 janvier à 9 h, 14 quai du Canal, par la porte du fournil.</p>
+    </div>
+
+    <h3 style="margin-top:28px">Si les 60 places sont prises</h3>
+    <div class="ecran"><p style="margin:0">Les 60 places sont prises. Merci pour ton intérêt ! Une place peut se libérer : demande en boutique. Et viens encourager les candidats vers midi, le 2 janvier, pour l'annonce des résultats.</p></div>
+  </div></section>
+
+  <section id="donnees" aria-labelledby="t-donnees" class="rgpd"><div class="conteneur">
+    <h2 id="t-donnees">Tes données</h2>
+    <dl>
+      <dt>Qui est responsable ?</dt><dd>Le Four du Canal, représenté par sa propriétaire, 14 quai du Canal, contact@le-four-du-canal.example (adresse fictive, exercice).</dd>
+      <dt>Pourquoi ?</dt><dd>Gérer ton inscription, te confirmer ta place, te rappeler la date la veille, te joindre en cas d'imprévu et publier le classement (prénom et initiale, seulement avec ton accord). Le code postal, facultatif, sert à savoir d'où viennent les participants. Les photos ne sont publiées qu'avec ton accord. Pas de publicité sans ton accord séparé.</dd>
+      <dt>Qui les voit ?</dt><dd>Seulement l'équipe de la boutique qui organise le concours. Jamais les autres candidats ni le public.</dd>
+      <dt>Où sont-elles ? <span class="annot" style="display:inline">vérifié en phase 0 sur tally.so/help/gdpr et airtable.com (DPA du 8/09/2026, FAQ résidence des données)</span></dt><dd>Le formulaire est géré par Tally (données stockées en Europe). La liste des inscrits est gérée par Airtable, dont les données sont hébergées aux États-Unis. Ce transfert est encadré par les clauses contractuelles types de la Commission européenne.</dd>
+      <dt>Combien de temps ?</dt><dd>Supprimées 3 mois après le concours <span class="annot" style="display:inline">durée proposée, [À CONFIRMER]</span></dd>
+      <dt>Tes droits</dt><dd>Consulter, corriger ou supprimer tes données, retirer tes accords (classement, photos) : écris à contact@le-four-du-canal.example. Réponse sous un mois. Tu peux aussi saisir la CNIL (cnil.fr).</dd>
+    </dl>
+  </div></section>
+</main>
+
+<footer><div class="conteneur">
+  <p>Le Four du Canal, pâtisserie indépendante, 14 quai du Canal (adresse fictive).</p>
+  <p><a href="#">Retour au site de la boutique</a> · <a href="#">Mentions légales</a> · <a href="#donnees">Données personnelles</a> · <a href="#">Accessibilité</a></p>
+</div></footer>
+
+<section aria-labelledby="t-acces" style="background:#EDEAE5"><div class="conteneur">
+  <h2 id="t-acces">Hors page : comment les visiteurs arrivent ici</h2>
+  <span class="annot">Emplacement du lien depuis le site WordPress [À CONFIRMER]. <strong>Risque</strong> : le proche qui gère le site ne vient que le dimanche 20/12, après la mise en ligne prévue le 18/12 (entretien du 15/12, Q9). La page peut être en ligne le 18/12, mais le lien depuis le site risque de ne pas l'être : inscrit dans la note (section 7, risques) et dans le plan. Emplacement proposé par moi : un bouton « Concours du 2 janvier : inscris-toi » en haut de l'accueil, à valider par Mme Passion et son proche. Instagram et affiche avec QR code : proposés par Pierre, acceptés par Mme Passion le 15/12 (Anne s'en occupe).</span>
+  <div class="grille grille-3">
+    <div class="carte"><h3>Bouton sur le site WordPress</h3><p>Emplacement et date de pose [À CONFIRMER].</p></div>
+    <div class="carte"><h3>Lien Instagram</h3><p>Secours dès le 18/12, publié par la boutique.</p></div>
+    <div class="carte"><h3>Affiche en caisse</h3><p>QR code vers cette page, imprimée par Anne dès le 18/12.</p></div>
+  </div>
+</div></section>
+
+</body>
+</html>
