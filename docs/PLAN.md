@@ -50,6 +50,8 @@ Chaque phase se termine par un résultat **vérifiable** (test, rendu, démonstr
 | Hypothèses hautes non validées (date, page séparée, saisie par Anne, format de publication, règles de calcul) | Build sur des règles fausses, à reprendre | Phase 5 bloquée tant qu'elles ne sont pas validées |
 
 ## 4. Décisions encore ouvertes
-1. Stack : à valider en phase 0.
-2. **Bloquant :** validation des hypothèses hautes de la note de cadrage (section 8) par Mme Passion avant la phase 5. Validation simulée : entretien d'exercice, réponses données par Claude en jeu de rôle.
-3. Page séparée ou intégrée à WordPress : réponse attendue avant la phase 3.
+1. ~~Stack~~ : tranchée en phase 0 (DECISIONS.md).
+2. ~~Hypothèses hautes de la note (section 8)~~ : validées le 2026-12-15 (validation simulée : entretien d'exercice, réponses données par Claude en jeu de rôle, `docs/brief/entretien-validation-simule-2026-12-15.md`). La phase 5 n'est plus bloquée.
+3. ~~Page séparée ou intégrée~~ : page séparée acceptée le 2026-12-15, avec le nom, le logo et les couleurs de la boutique. Prérequis de la phase 3 levé.
+4. À trancher en phase 4 : où le candidat voit son numéro sans e-mail réel ; comment Anne redonne une place libérée alors que Tally ferme au 60e envoi.
+5. Bouton sur le site WordPress : le proche ne vient que le dimanche 20/12, après la mise en ligne du 18/12. Secours : lien sur Instagram et affiche avec QR code dès le 18.
