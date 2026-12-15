@@ -5,7 +5,8 @@ Une entrée par session, la plus récente en haut.
 ### 2026-12-15 — Entretien de validation (simulé)
 - **Fait :** Pierre a mené l'entretien, Claude jouait Mme Passion. Réponses consignées dans docs/brief/entretien-validation-simule-2026-12-15.md ; hypothèses hautes validées ; textes mis à jour (marques levées sauf durée de conservation et adresse du site) ; décisions et plan à jour.
 - **Appris :** trois points nouveaux (accord photo, code postal facultatif, numéro sans e-mail réel) ; risque de calendrier sur le bouton du site.
-- **Non fait / à reprendre :** phase 3 (maquette) ; note de cadrage v1.0 à décider avec Pierre.
+- **Note de cadrage v1.0 (Notion) :** modifications ciblées ; la validation est marquée simulée (jeu de rôle) dans le bandeau, l'identification, l'historique, les sections 1, 4 à 9 ; la valeur de départ de 12 inscrits est sourcée comme réponse de jeu de rôle, pas comme comptage réel. Les objectifs et la répartition « qui voit quoi » restent « proposés », car non posés à la cliente.
+- **Non fait / à reprendre :** phase 3 (maquette).
 
 ### 2026-12-14 (suite) — Phases 0 et 1
 - **Fait :** plan validé ; phase 0 (six vérifications, deux lecteurs Haiku, points décisifs contrôlés) : stack Cloudflare Pages + Tally + Airtable gratuits, avec notation des jurés par Tally et e-mails simulés par formules ; phase 1 : page vide noindex et robots.txt, projet Cloudflare Pages relié par Pierre.
